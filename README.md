@@ -72,7 +72,7 @@ pip install -r requirements.txt
 
 Créer un fichier `.env` :
 ```env
-SANAapiKey=votre_cle_groq_api_ici
+AhmedapiKey=votre_cle_groq_api_ici
 ```
 
 5. **Lancer l'application**
